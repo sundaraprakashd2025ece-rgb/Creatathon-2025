@@ -1,0 +1,80 @@
+<!doctype html>
+<head>
+<title>
+BRAIN QUEST
+</title>
+</head>
+<style>
+h1
+{
+font-family:verdana;
+text-align:center;
+background-color:violet;
+color:white;
+}
+.center
+{
+display:block;
+margin-left:auto;
+margin-right:auto;
+}
+body
+{
+background-color:powderblue;
+}
+</style>
+<body>
+<img src="C:\Users\Madhavan\Documents\WhatsApp Image 2025-11-28 at 13.37.13_6051cf0e.jpg" class="center">
+</img>
+<h1>
+WELCOME TO BRAIN QUEST.
+</h1>
+<header>
+<h1>🧠 Brain Quest</h1>
+<p style="text-align:center;">Challenge your mind. Explore. Learn. Grow.</p>
+</header>
+<section id="about" class="container">
+<h2>About Brain Quest</h2>
+<p>Our mission is to help students improve logical thinking and general knowledge through fun quizzes and puzzles.</p>
+</section>
+<p id="question">
+</p>
+<input type="text" id="answer" placeholder="answer">
+<button onclick="check()">next</button>
+<p id="result"></p>
+<script>
+var questions=["1.what is the capital of the India?","2.what is 5+5"];
+var answers=["New Delhi","10"];
+var index=0;
+var score=0;
+document.getElementById("question").innerHTML=questions[index];
+function check()
+{
+var useranswer=document.getElementById("answer").value;
+if(useranswer == answers[index])
+{
+score++;
+}
+index++;
+document.getElementById("answer").value="";
+if(index < questions.length)
+{
+document.getElementById("question").innerHTML=questions[index];
+}
+else
+{
+document.getElementById("question").innerHTML="quiz completed";
+document.getElementById("result").innerHTML="your score "+score;
+}
+}
+</script>
+<footer>
+<p>@2025 BRAIN QUEST|ALL RIGHTS RESERVED</p>
+</footer>
+<section id="contact" class="container">
+<h2>Contact Us</h2>
+<p>Email: support@brainquest.com</p>
+<p>Phone: +91 8220537526</p>
+</section>
+</body>
+</html>
